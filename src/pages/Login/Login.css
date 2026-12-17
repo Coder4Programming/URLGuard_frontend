@@ -1,0 +1,43 @@
+.ug-auth-page {
+  padding-top: 3rem;
+  padding-bottom: 4rem;
+}
+
+.ug-auth-wrap {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.ug-auth-card {
+  padding: 2rem;
+}
+
+.ug-auth-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(0, 212, 255, 0.12);
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ug-preview-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 1.35rem 0 0.9rem;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ug-text-muted);
+}
+
+.ug-preview-divider::before,
+.ug-preview-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--ug-border);
+}

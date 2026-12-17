@@ -1,0 +1,40 @@
+.ug-dashboard-layout {
+  min-height: 100vh;
+  display: flex;
+  background-color: var(--ug-bg-primary);
+}
+
+.ug-dashboard-content-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ug-dashboard-topbar {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  border-bottom: 1px solid var(--ug-border);
+  background: rgba(16, 24, 39, 0.85);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.ug-dashboard-main {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .ug-dashboard-main {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,28 @@
+.ug-readiness-summary {
+  padding: 1.35rem;
+}
+
+.ug-readiness-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.6rem;
+}
+
+@media (min-width: 768px) {
+  .ug-readiness-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.ug-readiness-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--ug-radius-sm);
+  border: 1px solid var(--ug-border);
+  background: rgba(5, 9, 20, 0.55);
+}

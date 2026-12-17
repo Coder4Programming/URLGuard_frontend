@@ -1,0 +1,16 @@
+.ug-developers-page {
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.ug-code-block {
+  background: #050914;
+  border: 1px solid var(--ug-border);
+  border-radius: var(--ug-radius-sm);
+  padding: 0.9rem 1rem;
+  font-family: var(--ug-font-mono);
+  font-size: 0.8rem;
+  color: #cbd5e1;
+  overflow-x: auto;
+  margin: 0;
+}

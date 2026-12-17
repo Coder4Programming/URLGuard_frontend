@@ -1,0 +1,30 @@
+.ug-preview-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--ug-radius-sm);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.ug-preview-pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--ug-font-mono);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+  background: rgba(5, 9, 20, 0.72);
+  border: 1px solid var(--ug-border);
+  border-radius: var(--ug-radius-sm);
+  padding: 1rem;
+  margin: 0;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.ug-official-submit {
+  padding: 1.35rem;
+  border-color: rgba(0, 212, 255, 0.35);
+}

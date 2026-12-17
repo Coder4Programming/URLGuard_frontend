@@ -1,0 +1,29 @@
+.ug-public-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--ug-bg-primary);
+  position: relative;
+}
+
+.ug-public-main {
+  flex: 1;
+  padding-top: var(--ug-navbar-height);
+}
+
+.ug-skip-link {
+  position: absolute;
+  top: -120px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.65rem 1rem;
+  background: var(--ug-accent-primary);
+  color: #050914;
+  font-weight: 600;
+  border-radius: var(--ug-radius-sm);
+  transition: top 150ms ease;
+}
+
+.ug-skip-link:focus {
+  top: 1rem;
+}

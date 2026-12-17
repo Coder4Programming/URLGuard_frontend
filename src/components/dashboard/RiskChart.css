@@ -1,0 +1,16 @@
+.ug-chart-card {
+  padding: 1.35rem;
+}
+
+.ug-chart-empty {
+  height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px dashed var(--ug-border);
+  border-radius: var(--ug-radius-md);
+  background: rgba(5, 9, 20, 0.45);
+  padding: 1.5rem;
+}

@@ -1,0 +1,46 @@
+.ug-ev-gauge-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.25rem;
+  border-radius: var(--ug-radius-md);
+  border: 1px solid var(--ug-border);
+  background: rgba(5, 9, 20, 0.55);
+}
+
+.ug-ev-svg-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ug-ev-center {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.ug-ev-value {
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+.ug-ev-unit {
+  font-size: 0.72rem;
+  color: var(--ug-text-muted);
+}
+
+.ug-ev-pill {
+  margin-top: 0.55rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: rgba(0, 212, 255, 0.12);
+  color: #67e8f9;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+}

@@ -1,0 +1,84 @@
+.ug-pricing-page {
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.ug-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .ug-pricing-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.ug-pricing-card {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.ug-pricing-card--featured {
+  border-color: var(--ug-accent-primary);
+  box-shadow: var(--ug-shadow-card), var(--ug-shadow-glow);
+}
+
+.ug-pricing-tag {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  font-size: 0.7rem;
+  font-family: var(--ug-font-mono);
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  background: rgba(0, 212, 255, 0.16);
+  color: var(--ug-accent-primary);
+  border: 1px solid rgba(0, 212, 255, 0.35);
+}
+
+.ug-pricing-features {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  flex: 1;
+}
+
+.ug-pricing-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.85rem;
+}
+
+.ug-pricing-table th,
+.ug-pricing-table td {
+  padding: 0.85rem 1.15rem;
+  border-bottom: 1px solid rgba(36, 50, 71, 0.65);
+}
+
+.ug-pricing-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ug-text-secondary);
+  background: rgba(5, 9, 20, 0.65);
+}
+
+.ug-pricing-table td:first-child {
+  color: var(--ug-text-primary);
+  font-weight: 500;
+}
+
+.ug-pricing-table td:not(:first-child) {
+  color: var(--ug-text-secondary);
+  font-family: var(--ug-font-mono);
+  font-size: 0.8rem;
+}

@@ -1,0 +1,16 @@
+.ug-about-page {
+  padding-top: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.ug-about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .ug-about-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

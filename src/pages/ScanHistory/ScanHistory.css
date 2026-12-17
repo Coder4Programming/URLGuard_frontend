@@ -1,0 +1,37 @@
+.ug-history-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.ug-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.86rem;
+}
+
+.ug-table th {
+  padding: 0.9rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ug-text-secondary);
+  background: rgba(5, 9, 20, 0.7);
+  border-bottom: 1px solid var(--ug-border);
+}
+
+.ug-table td {
+  padding: 0.95rem 1rem;
+  border-bottom: 1px solid rgba(36, 50, 71, 0.6);
+}
+
+.ug-table-pagination {
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(5, 9, 20, 0.45);
+}

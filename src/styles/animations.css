@@ -1,0 +1,82 @@
+@keyframes ugPulseGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes ugFloatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes ugScanLine {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.65;
+  }
+  70% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translateY(220%);
+    opacity: 0;
+  }
+}
+
+@keyframes ugSkeletonShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.ug-animate-float {
+  animation: ugFloatSlow 5.5s ease-in-out infinite;
+}
+
+.ug-animate-pulse-glow {
+  animation: ugPulseGlow 4s ease-in-out infinite;
+}
+
+.ug-skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(17, 28, 46, 0.9) 25%,
+    rgba(36, 50, 71, 0.65) 50%,
+    rgba(17, 28, 46, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: ugSkeletonShimmer 1.5s infinite linear;
+  border-radius: var(--ug-radius-sm);
+}
+
+/* Reduced motion preference support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
